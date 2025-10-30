@@ -2,6 +2,8 @@
 
 Este projeto representa uma solução inicial da Safe Solutions Engenharia, focada em automatizar a contagem e classificação de válvulas industriais utilizando visão computacional. O sistema é projetado para detectar e classificar válvulas com base em P&IDs.
 
+>**Importante:** Nesta fase de desenvolvimento, o modelo de visão computacional está treinado e validado apenas para a detecção e classificação dos seguintes tipos de válvulas: esfera, borboleta, retenção, globo e gaveta.
+
 ## Instalação e Configuração
 
 Para configurar o ambiente de desenvolvimento e executar o projeto, siga os passos abaixo:
